@@ -1,0 +1,27 @@
+---
+import '@/styles/globals.css'
+import Layout from '../layouts/Layout.astro';
+import Navbar from '@/components/common/Navbar';
+import Footer from '@/components/common/Footer';
+import MottoSection from '@/components/motto/MottoSection';
+---
+
+<Layout title="Our Motto - SIRPRA">
+	<Navbar client:load />
+	<main>
+		<div class="relative bg-cover bg-center py-40"
+			style={{
+				backgroundImage: `url('../../moto.png')`
+			}}>
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h1 class="text-4xl font-bold mb-4"></h1>
+				<p class="text-xl max-w-3xl mx-auto">
+					
+				</p>
+			</div>
+		</div>
+		
+		<MottoSection client:load />
+	</main>
+	<Footer />
+</Layout>

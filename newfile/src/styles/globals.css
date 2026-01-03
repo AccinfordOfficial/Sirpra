@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    /* Primary theme gradient colors */
+    --primary-from: #f16e52;
+    --primary-to: #e31caf;
+    --primary: linear-gradient(90deg, #f16e52 0%, #e31caf 100%);
+    --primary-foreground: #fff;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: #e31caf;
+    --radius: 0.5rem;
+  }
+
+  .bluepatch {
+    background-color: #2563eb !important;
+    padding: 0 20px !important;
+    height: 100px !important;
+  }
+  .headtext {
+    line-height: 1.2em !important;
+    font-size: 1.2em !important;
+  }
+  .font-weight-bold {
+    font-weight: bold;
+    color: #010308;
+  }
+  .font-italibold {
+    font-style: italic;
+    font-weight: 600;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    /* Dark mode gradient (optional, can adjust as needed) */
+    --primary-from: #f16e52;
+    --primary-to: #e31caf;
+    --primary: linear-gradient(90deg, #f16e52 0%, #e31caf 100%);
+    --primary-foreground: #fff;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: #e31caf;
+  }
+}
+
+/* Primary button gradient style */
+.btn-primary,
+.button-primary,
+button.bg-primary,
+.bg-primary {
+  background: linear-gradient(90deg, #f16e52 0%, #e31caf 100%) !important;
+  color: #fff !important;
+  border: none;
+}
+
+.btn-primary:hover,
+.button-primary:hover,
+button.bg-primary:hover,
+.bg-primary:hover {
+  filter: brightness(0.95);
+  color: #fff !important;
+}
+
+/* If using Tailwind, you can also add a utility class: */
+.bg-gradient-primary {
+  background: linear-gradient(90deg, #f16e52 0%, #e31caf 100%) !important;
+  color: #fff !important;
+}
+
+/* Optional: override shadcn/ui Button if used */
+button[data-variant="default"] {
+  background: linear-gradient(90deg, #f16e52 0%, #e31caf 100%) !important;
+  color: #fff !important;
+  border: none;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.btn-blue{
+background-color: #2563eb !important;
+color:white !important;
+border-radius: 10px !important;
+padding-top:10px !important;
+font-size:12px !important;
+}
+
+.btn-blue:hover{
+background: linear-gradient(90deg, #f16e52 0%, #e31caf 100%) !important;
+color:white !important;
+border-radius: 10px !important;
+padding-top:10px !important;
+font-size:12px !important;
+}

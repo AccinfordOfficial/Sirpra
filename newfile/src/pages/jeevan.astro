@@ -1,0 +1,18 @@
+---
+import '@/styles/globals.css'
+import Layout from '../layouts/Layout.astro';
+import Navbar from '@/components/common/Navbar';
+import Footer from '@/components/common/Footer';
+import FounderSection from '@/components/about/FounderSection';
+import MissionSection from '@/components/about/MissionSection';
+import Jeevan from '@/components/services/Jeevan';
+---
+
+<Layout title="Jeevan - SIRPRA">
+	<Navbar client:load />
+	<main>
+		
+		<Jeevan client:load />
+		
+	<Footer />
+</Layout>

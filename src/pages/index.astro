@@ -1,0 +1,31 @@
+---
+import '@/styles/globals.css'
+import Layout from '../layouts/Layout.astro';
+import Navbar from '@/components/common/Navbar';
+import Footer from '@/components/common/Footer';
+import HeroBanner from '@/components/home/HeroBanner';
+import AboutPreview from '@/components/home/AboutPreview';
+import ServicesOverview from '@/components/home/ServicesOverview';
+import ClientsPreview from '@/components/home/ClientsPreview';
+import Emmadi from '../services/Emmadi';
+import Efiling from '../services/Efiling';
+import Accinford from '../services/Accinford';
+import SirivrtPage from '../services/Sirivrtpage';
+import Grasp from '../services/Grasp';
+import Hindhusthan from '../services/Hindhusthan';
+import Jeevan from '../services/Jeevan';
+
+---
+
+<Layout title="SIRPRA - Empowering Business Through Innovation & Reach">
+	<Navbar client:load />
+	<main>
+		<HeroBanner client:load />
+		<AboutPreview client:load />
+		<ServicesOverview client:load />
+		<ClientsPreview client:load />
+		
+	
+	</main>
+	<Footer />
+</Layout>

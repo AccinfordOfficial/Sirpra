@@ -1,0 +1,31 @@
+---
+import '@/styles/globals.css'
+import Layout from '../layouts/Layout.astro';
+import Navbar from '@/components/common/Navbar';
+import Footer from '@/components/common/Footer';
+import FounderSection from '@/components/about/FounderSection';
+import MissionSection from '@/components/about/MissionSection';
+---
+
+<Layout title="About Us - SIRPRA">
+	<Navbar client:load />
+	<main>
+		<div 
+			class="relative bg-cover bg-center py-40"
+			style={{
+				backgroundImage: `url('../../bgaboutus.png')`
+			}}
+		>
+			<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+				<h1 class="text-4xl font-bold mb-4 text-white" data-aos="fade-up"></h1>
+				<p class="text-xl max-w-3xl mx-auto text-blue-100" data-aos="fade-up" data-aos-delay="100">
+					
+				</p>
+			</div>
+		</div>
+		
+		<FounderSection client:load />
+		<MissionSection client:load />
+	</main>
+	<Footer />
+</Layout>

@@ -1,0 +1,22 @@
+---
+import '@/styles/globals.css'
+import Layout from '../layouts/Layout.astro';
+import Navbar from '@/components/common/Navbar';
+import Footer from '@/components/common/Footer';
+import CareersHero from '@/components/careers/CareersHero';
+import WhyJoinUs from '@/components/careers/WhyJoinUs';
+import JobOpenings from '@/components/careers/JobOpenings';
+import ApplicationForm from '@/components/careers/ApplicationForm';
+---
+
+<Layout title="Careers - SIRPRA">
+	<Navbar client:load />
+	<main>
+	
+		<CareersHero client:load />
+		<WhyJoinUs client:load />
+		<JobOpenings client:load />
+		<ApplicationForm client:load />
+	</main>
+	<Footer />
+</Layout>
